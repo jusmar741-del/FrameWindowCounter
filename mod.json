@@ -1,0 +1,57 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.frame-window-counter",
+	"name": "Frame Window Counter",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Counts the frame gap between your clicks (like a non-GD frame counter). Every hard click is bucketed as 1, 2, 3, 4, 5-6, 7-8 or 9-12 frames.",
+	"tags": ["utility", "interface", "gameplay"],
+	"settings": {
+		"show-overlay": {
+			"type": "bool",
+			"name": "Show Counter Overlay",
+			"description": "Show the bucket counter (9-12, 7-8, 5-6, 4, 3, 2, 1) in the top-left corner.",
+			"default": true
+		},
+		"show-rings": {
+			"type": "bool",
+			"name": "Show Click Rings",
+			"description": "Draw a colored ring with the frame gap number at every click, like in the example video.",
+			"default": true
+		},
+		"count-releases": {
+			"type": "bool",
+			"name": "Count Releases",
+			"description": "Also count button releases as inputs. Needed for wave, where releasing changes direction. Turn off to only measure press-to-press gaps.",
+			"default": true
+		},
+		"reset-on-death": {
+			"type": "bool",
+			"name": "Reset Counts Each Attempt",
+			"description": "Reset the bucket counters every time the level restarts.",
+			"default": true
+		},
+		"overlay-scale": {
+			"type": "float",
+			"name": "Overlay Scale",
+			"description": "Size of the counter overlay.",
+			"default": 0.5,
+			"min": 0.2,
+			"max": 1.2
+		},
+		"overlay-opacity": {
+			"type": "int",
+			"name": "Overlay Opacity",
+			"description": "Opacity of the counter overlay (0-255).",
+			"default": 255,
+			"min": 20,
+			"max": 255
+		}
+	}
+}
